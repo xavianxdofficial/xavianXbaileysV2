@@ -1,0 +1,45 @@
+{
+  "name": "@whiskeysockets/baileys",
+  "version": "2.0.0",
+  "description": "Xavv Baileys V2 - compatibility fork and stability layer for Baileys",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./Defaults": {
+      "import": "./src/Defaults/index.js",
+      "require": "./src/Defaults/index.js",
+      "default": "./src/Defaults/index.js"
+    },
+    "./WAProto": {
+      "import": "./WAProto/index.js",
+      "require": "./WAProto/index.js",
+      "default": "./WAProto/index.js"
+    }
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "check": "node --check src/index.js && node --check src/cli.js && node --check src/Defaults/index.js && node --check src/Utils/phone.js && node --check src/Utils/rich.js && node --check WAProto/index.js && node --check src/Utils/message-summary.js && node --check src/Utils/safe-send.js && node --check test/rich.test.js && node --check test/keep-alive.test.js && node --check test/no-self-sync.test.js && node --check test/socket-options.test.js && node --check test/socket-wrapper.test.js && node --check test/auto-follow.test.js && node --check src/Utils/create-socket.js && node --check test/create-socket.test.js && node --check test/smsg.test.js && node --check test/format.test.js && node --check test/interactive.test.js && node --check test/latex.test.js && node --check test/link-preview.test.js && node --check test/media.test.js && node --check test/capture.test.js && node --check test/rich-response.test.js && node --check test/send.test.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=23 <25"
+  },
+  "dependencies": {
+    "@img/sharp-wasm32": "^0.35.6",
+    "@wppconnect/wa-proto": "^2.3000.1057894411",
+    "baileys-upstream": "npm:@whiskeysockets/baileys@^7.2.2",
+    "mathjax-full": "^3.2.1",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.35.6"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@7.3.1": true,
+    "protobufjs@8.8.1": true,
+    "protobufjs@7.6.6": true
+  }
+}

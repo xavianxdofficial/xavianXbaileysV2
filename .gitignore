@@ -1,0 +1,20 @@
+node_modules/
+session/
+session*/
+session.backup-*/
+backups/
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.tgz
+*.pem
+*.key
+creds.json
+package.json.before-*
+
+# Local source backups
+*.bak
+*.before-*

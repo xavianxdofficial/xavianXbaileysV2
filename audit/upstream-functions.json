@@ -1,0 +1,1688 @@
+[
+  {
+    "name": "AuthFileCorruptError",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "BinaryInfo",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "LTHashMismatchError",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "MessageRetryManager",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "MessageSecretStore",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncContactProtocol",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncDeviceProtocol",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncDisappearingModeProtocol",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncQuery",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncStatusProtocol",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "USyncUsernameProtocol",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "__testOnly_ivForCounter",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "addTransactionCapability",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesDecrypt",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesDecryptCTR",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesDecryptGCM",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesDecryptWithIV",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesEncrypWithIV",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesEncrypt",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesEncryptCTR",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aesEncryptGCM",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "aggregateMessageKeysNotFromMe",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "areJidsSameUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "assertMeId",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "assertMediaContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "assertNodeErrorFree",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "assertPublicHttpUrl",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "binaryNodeToString",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "bindWaitForConnectionUpdate",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "bindWaitForEvent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildAckStanza",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildAddonJidCandidates",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildButtonsMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildEventResponseMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildGroupHistoryReportingNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildInteractiveContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildInteractiveMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildListMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildListSections",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildNativeFlowButton",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildNativeFlowResponse",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildPairingQRData",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildPollAddOptionLists",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildPollAddOptionMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildPollVoteMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildReplyButtons",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildScheduledMessageMetaNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildTemplateButtons",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "buildTemplateMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "bytesToCrockford",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "cancelledScheduledMessageCacheKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "chatModificationToAppPatch",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "cleanMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "compressGroupHistory",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "configureSuccessfulPairing",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "createSignalIdentity",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "debouncedTimeout",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeBinaryNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeDecompressedBinaryNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeGroupHistory",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeMediaRetryNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeMessageNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodePatches",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodePollAddOptionMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeScheduledMessageRevealKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeSyncdMutations",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeSyncdPatch",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decodeSyncdSnapshot",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decompressGroupHistory",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decompressingIfRequired",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decryptConditionalRevealMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decryptEventResponse",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decryptMediaRetryData",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decryptMessageAddon",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decryptMessageNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "decryptPollVote",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "default",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": false
+  },
+  {
+    "name": "defaultReconnectPolicy",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "delay",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "delayCancellable",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "derivePairingCodeKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadAndProcessHistorySyncNotification",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadContentFromMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadEncryptedContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadExternalBlob",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadExternalPatch",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadGroupHistoryBundle",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadHistory",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "downloadMediaMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeBase64EncodedStringForUpload",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeBigEndian",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeBinaryNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeGroupHistory",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeNewsletterMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodePollAddOptionMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeSignedDeviceIdentity",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeSyncdPatch",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeWAM",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encodeWAMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encryptMediaRetryRequest",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encryptScheduledMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "encryptedStream",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "ensureLTHashStateVersion",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extensionForMediaMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractAddressingContext",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractDeviceJids",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractE2ESessionFromRetryReceipt",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractImageThumb",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractMessageContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractSyncdPatches",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "extractUrlFromText",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "fetchLatestBaileysVersion",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "fetchLatestWaWebVersion",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateForwardMessageContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateGroupHistoryReportingTokens",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateLinkPreviewIfRequired",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateLoginNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateMdTagPrefix",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateMessageID",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateMessageIDV2",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateOrGetPreKeys",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateParticipantHashV2",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateProfilePicture",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateRegistrationId",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateRegistrationNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateSignalPubKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateStatusMentionMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateThumbnail",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateWAMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateWAMessageContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "generateWAMessageFromContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAddonMetaAttrs",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAggregateResponsesInEventMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAggregateVotesInPollMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAllBinaryNodeChildren",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAudioDuration",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAudioMimetype",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getAudioWaveform",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBinaryNodeChild",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBinaryNodeChildBuffer",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBinaryNodeChildString",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBinaryNodeChildUInt",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBinaryNodeChildren",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBinaryNodeMessages",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getBizNodeForMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getCallStatusFromNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getChatId",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getCodeFromWSError",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getCompanionPlatformId",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getCompanionWebClientType",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getContentType",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getDecryptionJid",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getDevice",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getEphemeralExpiration",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getErrorCodeFromStreamError",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getGroupMetadataUsernames",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getHistoryMsg",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getHttpStream",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getInteractiveResponse",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getKeyAuthor",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getMediaKeys",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getMessageAddonEnvelope",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getMessageAddonKind",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getMessageKeyUsernames",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getMessageSecret",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getMessageSecretKeyId",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getNativeFlowName",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getNextPreKeys",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getNextPreKeysNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getPairingCodePlatform",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getPlatformId",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getPollAddOptionMetaNode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getPreKeys",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getRawMediaUploadData",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getServerFromDomainType",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getStatusCodeForMediaRetry",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getStatusFromReceiptType",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getStatusMention",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getStatusMentionMetaAttrs",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getStatusSessionScope",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getStream",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getUnschedulableReason",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getUrlFromDirectPath",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getUrlInfo",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getVideoMetadata",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "getWAUploadToServer",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "handleIdentityChange",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "hasGroupStatusWrapper",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "hasNonNullishProperty",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "hkdf",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "hkdfInfoKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "hmacSign",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "initAuthCreds",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isAnimatedWebp",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isAnimatedWebpFile",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isAppStateSyncIrrecoverable",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isExpiredDisappearingMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isGroupHistoryReceiver",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isGroupHistoryShareableMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isGroupStatusAddon",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isGroupStatusMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isGroupStatusStanza",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isHostedLidUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isHostedPnUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isJidBot",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isJidBroadcast",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isJidGroup",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isJidMetaAI",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isJidNewsletter",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isJidStatusBroadcast",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isLidUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isMissingKeyError",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isPnUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isRealMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isStringNullOrEmpty",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isUsernameKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isWABusinessPlatform",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "isWhatsAppMediaHost",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "issueTcTokenIfNeeded",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "jidDecode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "jidEncode",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "jidNormalizedUser",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "makeAddonParentLookup",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "makeCacheableSignalKeyStore",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "makeEventBuffer",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "makeLtHashGenerator",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "makeNoiseHandler",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "makeWASocket",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": false
+  },
+  {
+    "name": "md5",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "mediaMessageSHA256B64",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "migrateAuthState",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "newLTHashState",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "normalizeMessageContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "normalizeUsername",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "orphanRevealKeyCacheKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "parseAndInjectE2ESessions",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "parseScheduledMessageMeta",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "patchInteractiveMessageForDevice",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "pendingScheduledMessageCacheKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "prepareDisappearingMessageSettingContent",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "prepareWAMessageMedia",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "processGroupHistoryBundle",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "processHistoryMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "processSyncAction",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "promiseTimeout",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "readTcToken",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "reduceBinaryNodeToDictionary",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "replyButtonsToInteractive",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "runDetached",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "selectGroupHistoryMessages",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "selectOutOfWindowPinnedMessages",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "sentScheduledMessageCacheKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "sha256",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "shouldIncrementChatUnread",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "signedKeyPair",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "toBuffer",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "toGroupHistoryWebMessageInfo",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "toMessageSecretBytes",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "toNumber",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "toReadable",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "transferDevice",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "trimUndefined",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "unixTimestampSeconds",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "unpadRandomMax16",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "unwrapDeviceSentMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "updateMessageWithEventResponse",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "updateMessageWithPollUpdate",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "updateMessageWithReaction",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "updateMessageWithReceipt",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "uploadWithNodeHttp",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "useMultiFileAuthState",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "useSqliteAuthState",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "validateMessageHistoryBundle",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "validateMessageHistoryMetadata",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "validateUsername",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "verifyNoiseCertificateChain",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "wrapGroupStatusMessage",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "writeRandomPadMax16",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "xmppPreKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  },
+  {
+    "name": "xmppSignedPreKey",
+    "upstreamType": "function",
+    "xavvType": "function",
+    "sameReference": true
+  }
+]
