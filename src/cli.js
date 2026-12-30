@@ -1,5 +1,6 @@
 import readline from 'node:readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
+import { createRequire } from 'node:module';
 import qrcode from 'qrcode-terminal';
 
 import {
@@ -35,29 +36,47 @@ let starting = false;
 let stopping = false;
 let credsSaveQueue = Promise.resolve();
 
-const CYAN = '\x1b[36m';
-const RESET = '\x1b[0m';
+const packageInfo = createRequire(import.meta.url)('../package.json');
+const supportsColor = Boolean(
+  output.isTTY &&
+  !process.env.NO_COLOR &&
+  process.env.TERM !== 'dumb'
+);
 
-const sleep = ms =>
-  new Promise(resolve => setTimeout(resolve, ms));
+const CYAN = supportsColor ? '\x1b[36m' : '';
+const BLUE = supportsColor ? '\x1b[34m' : '';
+const WHITE = supportsColor ? '\x1b[97m' : '';
+const RESET = supportsColor ? '\x1b[0m' : '';
 
-console.log(CYAN + `
-__   __   ___   __   __   __
-\\ \\ / /  / _ \\  \\ \\ / /  \\ \\ / /
- \\ V /  / /_\\ \\  \\ V /    \\ V /
-  | |   |  _  |   | |      | |
-  |_|   |_| |_|   |_|      |_|
+const WIDTH = 32;
+const row = (value = '') =>
+  '│' + String(value).padEnd(WIDTH).slice(0, WIDTH) + '│';
 
-              XAVV BAILEYS V2
-          WhatsApp Library Framework
+const center = (value = '') => {
+  const left = Math.max(0, Math.floor((WIDTH - value.length) / 2));
+  return row(' '.repeat(left) + value);
+};
 
-          DEVELOPER : @xavv
-          CREDIT    : ${XAVV_CREDIT}
-          STATUS    : INITIALIZING
+const banner = [
+  '',
+  '╭' + '─'.repeat(WIDTH) + '╮',
+  row(),
+  center('✦ XAVV BAILEYS ✦'),
+  center('WHATSAPP WEB CLIENT'),
+  row(),
+  '├' + '─'.repeat(WIDTH) + '┤',
+  row('VERSION : ' + (packageInfo.version || 'unknown')),
+  row('NODE    : ' + process.version),
+  row('PLATFORM: ' + process.platform + '/' + process.arch),
+  row(),
+  '╰' + '─'.repeat(WIDTH) + '╯',
+  ''
+].join('\n');
 
-====================================================
-` + RESET);
-
+console.log(CYAN + banner + RESET);
+console.log(WHITE + '  DEVELOPER : @youknowxav' + RESET);
+console.log(BLUE + '  CREDIT    : @youknowxav' + RESET);
+console.log('');
 async function getPairingNumber() {
   if (pairingNumber) return pairingNumber;
 
